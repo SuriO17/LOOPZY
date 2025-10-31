@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Music</string>
+    <string name="album_cover">Portada del álbum</string>
+    <string name="song_title">Perfect</string>
+    <string name="artist_name">Ed Sheeran</string>
+
+</resources>
